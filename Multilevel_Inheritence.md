@@ -54,5 +54,6 @@ print("Location:", obj.getLocation())
 ~~~
 ## Sample Output
 <img width="552" height="170" alt="image" src="https://github.com/user-attachments/assets/e6a83ac2-6e29-45f5-aebd-4d1e9484d28b" />
+
 ## Result
 Thus the Given Program is Successfully Done
